@@ -1,0 +1,12 @@
+# build output (published as GitHub Release assets instead)
+release/
+.pyinstaller/
+build/
+dist/
+*.spec
+
+# local runtime data: settings, learned battery stats, device logs
+data/
+
+__pycache__/
+*.pyc

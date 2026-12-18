@@ -1,0 +1,20 @@
+{
+  "manifest_version": 3,
+  "name": "b7tube",
+  "version": "1.0.0",
+  "description": "Alt+P: open the YouTube video in a Picture-in-Picture window for the b7tube overlay.",
+  "permissions": ["scripting", "activeTab"],
+  "host_permissions": ["*://*.youtube.com/*"],
+  "background": { "service_worker": "background.js" },
+  "action": {
+    "default_title": "b7tube: видео поверх экрана (Alt+P)",
+    "default_icon": { "16": "icons/16.png", "48": "icons/48.png", "128": "icons/128.png" }
+  },
+  "icons": { "16": "icons/16.png", "48": "icons/48.png", "128": "icons/128.png" },
+  "commands": {
+    "_execute_action": {
+      "suggested_key": { "default": "Alt+P" },
+      "description": "Открыть / закрыть видео поверх экрана"
+    }
+  }
+}
